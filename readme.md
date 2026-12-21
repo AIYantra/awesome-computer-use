@@ -21,6 +21,7 @@ Computer use refers to artificial intelligence agents and multimodal models capa
 - [Extra](https://github.com/AIYantra/extra) - Sovereign desktop automation engine and MCP server featuring hardware-level human actuation, visual grounding, and Dual-Plane execution.
 - [Open-Interpreter](https://github.com/openinterpreter/open-interpreter) - Open-source, locally executing implementation of OpenAI's Code Interpreter for computer control.
 - [OS-Copilot](https://github.com/OS-Copilot/OS-Copilot) - Autonomous agent system capable of interacting with diverse operating system elements across Linux, macOS, and Windows.
+- [ReMynd](https://remyndai.com) - Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; local transcription and zero-retention cloud AI endpoints.
 - [SpaceO](https://github.com/ParthJadhav/SpaceO) - Provides virtual displays, Accessibility controls and window capture for agents on macOS.
 - [UFO](https://github.com/microsoft/UFO) - Dual-agent OS automation system developed by Microsoft for seamless Windows application control.
 
