@@ -68,6 +68,7 @@ Computer use refers to artificial intelligence agents and multimodal models capa
 
 - [A Survey on GUI Agents](https://arxiv.org/abs/2410.05243) - Comprehensive survey of vision-language models and reinforcement learning frameworks for GUI automation.
 - [OSWorld: Benchmarking Multimodal Agents on OS](https://arxiv.org/abs/2404.07972) - Foundational paper introducing real-world multimodal operating system task benchmarks.
+- [TickCUA: A Real-Time Computer-Use Agent with 0.2M Parameters](https://arxiv.org/abs/2612.44286) - Studies how a small visual policy can remember a brief alert and open the matching report after a job list is reordered.
 - [UI-TARS: An End-to-End GUI Agent](https://arxiv.org/abs/2501.12332) - Architecture and empirical results for native vision-language computer control.
 
 ## Contributing
