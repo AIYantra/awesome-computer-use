@@ -23,6 +23,7 @@ Computer use refers to artificial intelligence agents and multimodal models capa
 - [OS-Copilot](https://github.com/OS-Copilot/OS-Copilot) - Autonomous agent system capable of interacting with diverse operating system elements across Linux, macOS, and Windows.
 - [SpaceO](https://github.com/ParthJadhav/SpaceO) - Provides virtual displays, Accessibility controls and window capture for agents on macOS.
 - [UFO](https://github.com/microsoft/UFO) - Dual-agent OS automation system developed by Microsoft for seamless Windows application control.
+- [UltraDive](https://github.com/ReallyFloppyPenguin/UltraDive) - Voice- or text-driven desktop agent for Windows, macOS, and Linux (X11) that works from screen captures and runs mouse and keyboard actions while the model is still responding.
 
 ## Multimodal GUI Grounding Models
 
