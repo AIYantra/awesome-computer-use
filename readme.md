@@ -17,6 +17,7 @@ Computer use refers to artificial intelligence agents and multimodal models capa
 ## Desktop and OS Automation Engines
 
 - [Anthropic Computer Use](https://github.com/anthropics/anthropic-quickstarts/tree/main/computer-use-demo) - Reference implementation for Claude 3.5 Sonnet's native desktop automation capabilities.
+- [Barohae](https://github.com/lsszz2100/barohae) - Voice and chat widget for Windows that reads the screen, moves its own pointer and clicks or types, with Claude, GPT or Gemini as the model.
 - [Cradle](https://github.com/baai-agents/Cradle) - General computer control framework enabling agents to master commercial software and complex desktop games.
 - [Extra](https://github.com/AIYantra/extra) - Sovereign desktop automation engine and MCP server featuring hardware-level human actuation, visual grounding, and Dual-Plane execution.
 - [Open-Interpreter](https://github.com/openinterpreter/open-interpreter) - Open-source, locally executing implementation of OpenAI's Code Interpreter for computer control.
