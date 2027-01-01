@@ -25,6 +25,7 @@ Computer use refers to artificial intelligence agents and multimodal models capa
 - [SpaceO](https://github.com/ParthJadhav/SpaceO) - Provides virtual displays, Accessibility controls and window capture for agents on macOS.
 - [UFO](https://github.com/microsoft/UFO) - Dual-agent OS automation system developed by Microsoft for seamless Windows application control.
 - [UltraDive](https://github.com/ReallyFloppyPenguin/UltraDive) - Voice- or text-driven desktop agent for Windows, macOS, and Linux (X11) that works from screen captures and runs mouse and keyboard actions while the model is still responding.
+- [Voik](https://voik.app) - Voice agent for macOS that reads the accessibility tree first, takes screenshots only when needed, and works with Claude, GPT, Gemini, Grok or a local model.
 
 ## Multimodal GUI Grounding Models
 
